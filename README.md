@@ -35,4 +35,4 @@ SmartSplit is an AI-Powered Trip Planning and Intelligent Expense Sharing System
 
 Amirtha Vinod
 
-MSc Artificial Intelligence
+
